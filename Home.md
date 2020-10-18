@@ -1,6 +1,7 @@
 Welcome to the Everce Wiki.
 
 # Planning Phase
-1. [Requirements](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/1.-Requirements)
-1. [Design](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/2.-Design)
-1. [Testing](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/3.-Testing)
+The following links show the submission status.
+1. [Requirements](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/1.-Requirements/3c996710ba243e0d1a82495567b5b25b147b12d4)
+1. [Design](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/2.-Design/d8b7027027690c180f879c0cf222092524fa7a84)
+1. [Testing](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/3.-Testing/d12d39643d3fd86b512ec999fb82a5fe52a18dd4)
