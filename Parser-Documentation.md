@@ -56,6 +56,7 @@ Friend methods:
   * The stream needs to be binary, every input is read in a binary fashion.
   * This method invokes the stream operator of the CIFF.
 
+## Auxiliary Object
 ### Preview Provider
 The primary role of this class is to export a function which can be used by an other component.
 It contains a single function which from a raw CAFF file generates a preview file in .bmp format.
