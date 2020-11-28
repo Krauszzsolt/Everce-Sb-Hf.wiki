@@ -54,7 +54,7 @@ Friend methods:
 * operator>>(is: std::istream&, caff: CAFF&): std::istream& - Parses a CAFF file from a stream
   * This method parses the file based on the specification of the CAFF files. When the file is faulty, the parser throws a CAFF_format_exception.
   * The stream needs to be binary, every input is read in a binary fashion.
-  * This method invokes the stream operator of the CIFF.
+  * This method invokes the stream operator of the CIFF object.
 
 ## Auxiliary Object
 ### Preview Provider
