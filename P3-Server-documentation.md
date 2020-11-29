@@ -20,4 +20,4 @@ User management and role management is done via the [ASP.NET Core Identity](http
 ## Notes
 Currently, the secret used for generating the JWT tokens and the basic admin account credentials are not encrypted. There are several methods to provide this data securely (central password stores, encrypted configuration files, etc.), but it ultimately depends on where the system is installed and what is the level of security needed. So we considered this out-of-scope for the assignment.
 
-The files are not checked against any kind of antivirus, as this would require integrating one into the system. This, again, depends on specific circumstances, so we considered this out-of-scope as well.
+The files are not checked against any kind of antivirus software, as this would require integrating one into the system. This, again, depends on specific circumstances, so we considered this out-of-scope as well.
