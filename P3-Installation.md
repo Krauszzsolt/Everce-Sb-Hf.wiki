@@ -10,3 +10,7 @@
 1. Run ‘npm install’ command, which will download npm packages and generate the API
 1. Start the application with the 'ng serve' command
 1. The application is available on the default URL (http://localhost:4200/)
+
+## Admin account
+* username: admin
+* password: password123
