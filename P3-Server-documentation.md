@@ -1,4 +1,4 @@
-**[note: this was assigned to our fifth member, who left us during the last weekend without completing his tasks]**
+**[note: this documentation was assigned to our fifth member, who left us during the last weekend without completing his tasks]**
 
 ## Structure
 The server-side is made up of 3 layers: data access layer, business logic layer and service layer.
