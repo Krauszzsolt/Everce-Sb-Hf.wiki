@@ -10,5 +10,5 @@ The following links show the submission status.
 1. [Installation](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/P3-Installation)
 1. [Parser](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/P3-Parser-Documentation)
 1. [Backend](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/P3-Server-documentation)
-1. [Frontend](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/P3-Client-documentation)
-1. [Testing](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/P3---Testing)
+1. [Frontend](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/P3-Client-documentation) (unfinished)
+1. [Testing](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/P3---Testing) (unfinished)
