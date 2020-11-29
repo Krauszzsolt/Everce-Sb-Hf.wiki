@@ -1,1 +1,1 @@
-**[note: this was assigned to our fifth member, who left us during the last weekend without completing his tasks]**
+**[note: testing and this documentation was assigned to our fifth member, who left us during the last weekend without completing his tasks]**
