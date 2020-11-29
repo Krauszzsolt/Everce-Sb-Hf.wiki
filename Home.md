@@ -7,6 +7,7 @@ The following links show the submission status.
 1. [Testing](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/3.-Testing/d12d39643d3fd86b512ec999fb82a5fe52a18dd4)
 
 # Programmer Documentation
+The following links show the submission status.
 1. [Installation](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/P3-Installation)
 1. [Parser](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/P3-Parser-Documentation)
 1. [Backend](https://github.com/Krauszzsolt/Everce-Sb-Hf/wiki/P3-Server-documentation)
